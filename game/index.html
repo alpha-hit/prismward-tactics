@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRISMWARD TACTICS — Light, Bent to War</title>
+<meta name="description" content="Turn-based tactics where light is the weapon and prisms bend it: 8 classes, 16 abilities, 9 enemy kinds, a 3-phase boss, 8 campaign missions plus skirmish, daily seed, endless waves and a gauntlet.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="topbar"></header>
+<main id="layout">
+  <aside id="left" aria-label="Roster, campaign missions and modes"></aside>
+  <section id="stage">
+    <canvas id="board" width="768" height="576"></canvas>
+    <div id="controls">
+      Mouse/touch · <b>1–6</b> select warden · <b>Q/W</b> abilities ·
+      <b>E</b> end turn · <b>Space</b> wait · <b>U</b> undo move ·
+      <b>F</b> fast enemy turn · <b>H</b> help · <b>M</b> mute · <b>R</b> restart
+    </div>
+  </section>
+  <aside id="right" aria-label="Unit card, forecast, intents and log"></aside>
+</main>
+<div id="banner" style="display:none"></div>
+<script type="module" src="js/main-game.js"></script>
+</body>
+</html>
